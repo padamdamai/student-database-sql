@@ -84,3 +84,6 @@ clear
 ./insert_data.sh
 ./insert_data.sh
 ./insert_data.sh
+celar
+clear
+cp students.csv students_test.csv
